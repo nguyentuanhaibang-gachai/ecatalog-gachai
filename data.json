@@ -1,0 +1,3194 @@
+{
+ "meta": {
+  "title": "E-Catalog 2027",
+  "brand": "Gach.AI",
+  "slogan": "Chọn đúng gạch, đẹp trọn ngôi nhà.",
+  "hotline": "0938 872 866",
+  "zalo": "0938872866",
+  "email": "info.gach.ai@gmail.com",
+  "address": "161 Đường số 5, Lakeview, P. An Phú, TP Thủ Đức, TP.HCM",
+  "showPrice": true,
+  "updated": "2026-12-20",
+  "source": "demo",
+  "cover": "img/cover-travertine.webp"
+ },
+ "collections": [
+  {
+   "id": "wooden",
+   "name": "Wooden",
+   "tagline": "Ấm áp vân gỗ, bền bỉ như đá",
+   "desc": "Vân gỗ chân thực và ấm áp, kết hợp độ bền của gạch porcelain, cho không gian sống gần gũi, tinh tế mà vẫn tiện nghi.",
+   "cover": "img/cover-wooden.webp",
+   "tone": "#d9c8b2",
+   "storyTitle": "Mang hơi ấm của gỗ vào mọi góc nhà",
+   "story": "Có một cảm giác rất riêng khi bước chân trần trên sàn gỗ vào buổi sáng, ấm và êm như được ôm vào lòng. Wooden giữ nguyên cảm giác ấy trong từng thớ vân, từng sắc nâu trầm, chỉ khác là bạn không còn phải lo nước đổ, mối mọt hay vết trầy theo năm tháng.\nNhờ vậy, gỗ có thể theo bạn vào cả phòng tắm, ra ban công hay quanh gian bếp, những nơi trước đây ít ai dám nghĩ tới.",
+   "spaces": "Phòng khách, phòng ngủ, ban công, quán cà phê",
+   "pairing": "Tường trắng ấm, nội thất mây tre, vải linen mộc"
+  },
+  {
+   "id": "decor",
+   "name": "Decor",
+   "tagline": "Hoa văn làm điểm nhấn cho từng mảng tường",
+   "desc": "Hoa văn và màu sắc độc đáo giúp bức tường hay sàn nhà trở thành một tác phẩm nghệ thuật, dễ phối để tôn lên phong cách riêng của gia chủ.",
+   "cover": "img/cover-decor.webp",
+   "tone": "#e6ded2",
+   "storyTitle": "Một mảng hoa văn, cả căn phòng bừng sáng",
+   "story": "Đôi khi một góc nhà chỉ cần thêm chút hoa văn là đủ có hồn. Một khoảng sàn bếp gợi nhớ những con phố Địa Trung Hải, một bức tường nhà tắm mang dáng gạch bông Sài Gòn xưa, hay vài bậc thềm vui mắt đón khách về.\nDecor đẹp nhất khi được dùng vừa đủ. Hãy để nó làm điểm nhấn, phần còn lại cứ để trơn và nhẹ nhàng, căn phòng sẽ có cá tính mà vẫn thư thái.",
+   "spaces": "Sàn bếp, nhà tắm, lối vào, tường điểm nhấn",
+   "pairing": "Gạch Mono cùng tông, gỗ tự nhiên, cây xanh"
+  },
+  {
+   "id": "concrete",
+   "name": "Concrete",
+   "tagline": "Thô mộc, tối giản, thời thượng",
+   "desc": "Vẻ đẹp nguyên bản của xi măng thô mộc, tối giản nhưng tinh tế. Dễ phối cùng mọi phong cách nội thất hiện đại.",
+   "cover": "img/cover-concrete.webp",
+   "tone": "#d3d0c9",
+   "storyTitle": "Vẻ đẹp lặng lẽ của những điều mộc",
+   "story": "Concrete gợi nhớ những bức tường xi măng còn in dấu bay của người thợ, mộc mạc mà có chiều sâu. Đó là chất liệu quen thuộc của những căn loft, quán cà phê nhỏ hay showroom mang tinh thần tối giản.\nĐiều khác biệt là bề mặt này không nứt, không thấm và rất dễ lau chùi. Những khổ gạch lớn ít đường ron giúp không gian liền lạc, yên tĩnh như được đổ một lần.",
+   "spaces": "Phòng khách hiện đại, bếp mở, văn phòng, cửa hàng",
+   "pairing": "Gỗ sáng màu, kim loại đen, nhiều cây xanh"
+  },
+  {
+   "id": "marble",
+   "name": "Marble",
+   "tagline": "Sang trọng của đá cẩm thạch",
+   "desc": "Những đường vân mềm mại, giàu chiều sâu của đá cẩm thạch, mang lại cảm giác đẳng cấp nhưng vẫn dễ ứng dụng.",
+   "cover": "img/cover-marble.webp",
+   "tone": "#ece8e1",
+   "storyTitle": "Nét sang của đá, nhẹ nhàng trong từng ngày",
+   "story": "Từ lâu, đá cẩm thạch đã gắn với những không gian sang trọng, với đường vân mềm như khói và ánh sáng dịu lan trên mặt đá. Marble giữ trọn vẻ đẹp ấy nhưng nhẹ nhàng hơn cho cuộc sống hằng ngày, ít lo ố màu, dễ chăm sóc và đồng đều giữa các viên.\nBề mặt bóng khiến phòng khách thêm rộng và sáng, còn bề mặt mờ mịn mang lại cảm giác êm chân cho phòng tắm. Những mẫu vân nối tiếp giúp cả bức tường trông như một phiến đá liền.",
+   "spaces": "Phòng khách, sảnh, phòng tắm master, mặt bếp",
+   "pairing": "Kim loại màu đồng, gỗ óc chó, vải nhung"
+  },
+  {
+   "id": "mono",
+   "name": "Mono",
+   "tagline": "Thuần khiết những gam màu đơn sắc",
+   "desc": "Sự tinh giản của những gam màu đơn sắc, linh hoạt từ tối giản thanh lịch đến cá tính đậm nét.",
+   "cover": "img/cover-mono.webp",
+   "tone": "#efede8",
+   "storyTitle": "Khi sự giản dị trở thành điểm nhấn",
+   "story": "Mono là những viên gạch một màu, từ trắng sữa, kem, be đến xám tro và đen than. Không vân, không họa tiết, chúng lặng lẽ làm nền để ánh sáng, đồ nội thất và nhịp sống của gia đình được nổi bật.\nCũng vì giản dị mà Mono rất khó chọn sai. Bạn có thể phối cùng Wooden cho ấm, đặt cạnh Decor cho vui mắt, hoặc phủ cả căn hộ theo tinh thần tối giản Nhật Bản.",
+   "spaces": "Căn hộ, nhà phố, mọi không gian tối giản",
+   "pairing": "Hợp với mọi bộ sưu tập, nội thất gỗ, đá tự nhiên"
+  },
+  {
+   "id": "stone",
+   "name": "Stone",
+   "tagline": "Vững chãi và gần gũi thiên nhiên",
+   "desc": "Tái hiện chân thực từng vân đá và sắc thái tự nhiên, cho không gian bền vững, sang trọng mà vẫn mộc mạc.",
+   "cover": "img/cover-stone.webp",
+   "tone": "#2e2c29",
+   "storyTitle": "Chạm vào thiên nhiên ngay trong nhà",
+   "story": "Stone mang về những phiến đá tự nhiên với vân thớ, lỗ rỗ và sắc màu thay đổi theo từng viên. Chỉ cần đặt xuống, không gian đã có ngay cảm giác vững chãi, mát lành và gần gũi như một khu nghỉ dưỡng.\nNhiều mẫu có bề mặt nhám êm chân, chống trơn tốt, nên rất hợp cho sân vườn, lối dạo, hồ bơi hay những bức tường ngoài trời quanh năm nắng gió.",
+   "spaces": "Sân vườn, ngoại thất, phòng tắm, phong cách resort",
+   "pairing": "Gỗ, cây nhiệt đới, gạch Travertine"
+  },
+  {
+   "id": "mosaic",
+   "name": "Mosaic",
+   "tagline": "Ghép nên cá tính riêng",
+   "desc": "Những viên gạch nhỏ nhiều màu sắc và hình khối, dễ biến tấu thành các mảng trang trí độc đáo.",
+   "cover": "img/cover-mosaic.webp",
+   "tone": "#3a3733",
+   "storyTitle": "Những mảnh nhỏ kể câu chuyện lớn",
+   "story": "Mosaic là nghệ thuật ghép mảnh đã có từ thời La Mã. Những viên gạch nhỏ hình vảy cá, lục giác hay chiếc lá có thể ôm theo mọi đường cong và len vào từng góc hốc mà gạch khổ lớn khó chạm tới.\nChỉ một mảng Mosaic sau bồn rửa, trong hốc tắm hay quanh quầy bar, căn phòng đã có điểm nhìn riêng, lấp lánh và đầy cá tính.",
+   "spaces": "Tường bếp, nhà tắm, hồ bơi, quầy bar",
+   "pairing": "Mono trắng, Subway, phụ kiện đồng thau"
+  },
+  {
+   "id": "subway",
+   "name": "Subway",
+   "tagline": "Gạch metro kinh điển, luôn hợp xu hướng",
+   "desc": "Hình chữ nhật quen thuộc lấy cảm hứng từ gạch metro, đơn giản, sạch sẽ và phối ghép linh hoạt.",
+   "cover": "img/cover-subway.webp",
+   "tone": "#e3dfd7",
+   "storyTitle": "Vẻ đẹp kinh điển chưa bao giờ cũ",
+   "story": "Đầu thế kỷ trước, những viên gạch trắng hình chữ nhật được ốp khắp các ga tàu điện ngầm New York vì sạch sẽ và sáng sủa. Hơn trăm năm sau, gạch thẻ vẫn là lựa chọn được yêu thích cho gian bếp và phòng tắm.\nLớp men bóng như làm thủ công, cạnh vát mềm, bảng màu đi từ trắng, kem đến xanh rêu. Xếp so le, xếp đứng hay xương cá, mỗi cách lại tạo một nhịp điệu riêng cho bức tường.",
+   "spaces": "Tường bếp, nhà tắm, quán cà phê, tiệm bánh",
+   "pairing": "Sàn Mono, gỗ, ron trắng hoặc xám đậm"
+  },
+  {
+   "id": "terrazzo",
+   "name": "Terrazzo",
+   "tagline": "Hạt đá đa sắc, trẻ trung và nghệ thuật",
+   "desc": "Hạt đá tự nhiên đa sắc trên nền gạch cá tính, vừa trẻ trung sáng tạo vừa bền bỉ cho cả nội thất và ngoại thất.",
+   "cover": "img/cover-terrazzo.webp",
+   "tone": "#dcd8d1",
+   "storyTitle": "Ký ức đá mài, khoác áo mới",
+   "story": "Nhiều người vẫn nhớ nền đá mài lấm tấm trong những ngôi nhà xưa, mát lạnh mỗi trưa hè. Terrazzo ra đời từ chính ý tưởng ấy ở Venice, khi người thợ gom những mảnh đá vụn trộn vào nền rồi mài phẳng.\nPhiên bản gạch hôm nay giữ lại nét lấm tấm vui mắt đó, nhưng phẳng mịn, đồng đều và thi công nhanh hơn nhiều. Hợp với cả không gian hoài cổ lẫn những căn nhà trẻ trung.",
+   "spaces": "Phòng khách, sảnh, cửa hàng, quán cà phê",
+   "pairing": "Mono trơn, gỗ sáng, nội thất retro"
+  },
+  {
+   "id": "travertine",
+   "name": "Travertine",
+   "tagline": "Thanh lịch của đá tự nhiên",
+   "desc": "Đường vân mềm mại và gam màu trung tính của đá travertine, lý tưởng cho không gian sang trọng, bền vững theo thời gian.",
+   "cover": "img/cover-travertine.webp",
+   "tone": "#e7dccb",
+   "storyTitle": "Sắc be ấm của đá suối khoáng",
+   "story": "Travertine là loại đá hình thành quanh những dòng suối khoáng nóng, mang sắc be ấm áp cùng những đường vân lớp nằm ngang rất riêng. Đấu trường La Mã cổ được xây từ loại đá này, và hôm nay nó trở lại trong những không gian thanh lịch, tĩnh tại.\nGạch Travertine giữ lại vẻ mộc mạc ấy mà không cần trám lỗ hay lo thấm nước. Khổ lớn cho sàn rộng thoáng, mẫu sọc gân cho bức tường thêm chiều sâu.",
+   "spaces": "Phòng khách, phòng tắm, mặt tiền, spa",
+   "pairing": "Gỗ sồi, vải bố, gốm thô, ánh đèn vàng ấm"
+  }
+ ],
+ "products": [
+  {
+   "code": "4590NOHA45916DC",
+   "col": "wooden",
+   "order": 1,
+   "hot": true,
+   "price": 338000,
+   "unit": "m²",
+   "w": 450,
+   "l": 900,
+   "t": 10,
+   "m2Box": 1.62,
+   "pcsBox": 4,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "",
+   "images": [
+    "img/4590NOHA45916DC.webp"
+   ]
+  },
+  {
+   "code": "612NOHA61202",
+   "col": "wooden",
+   "order": 2,
+   "hot": true,
+   "price": 473000,
+   "unit": "m²",
+   "w": 600,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 2,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "",
+   "images": [
+    "img/612NOHA61202.webp"
+   ]
+  },
+  {
+   "code": "612NOHA61210",
+   "col": "wooden",
+   "order": 3,
+   "hot": true,
+   "price": 473000,
+   "unit": "m²",
+   "w": 600,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 2,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "",
+   "images": [
+    "img/612NOHA61210.webp"
+   ]
+  },
+  {
+   "code": "1590AM6520",
+   "col": "wooden",
+   "order": 4,
+   "hot": false,
+   "price": 314000,
+   "unit": "m²",
+   "w": 150,
+   "l": 900,
+   "t": 10,
+   "m2Box": 1.08,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "Kem",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/1590AM6520.webp"
+   ]
+  },
+  {
+   "code": "1590AM6524",
+   "col": "wooden",
+   "order": 5,
+   "hot": false,
+   "price": 314000,
+   "unit": "m²",
+   "w": 150,
+   "l": 900,
+   "t": 10,
+   "m2Box": 1.08,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "Kem",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/1590AM6524.webp"
+   ]
+  },
+  {
+   "code": "20100TC1101",
+   "col": "wooden",
+   "order": 6,
+   "hot": false,
+   "price": 368000,
+   "unit": "m²",
+   "w": 200,
+   "l": 1000,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 6,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "E ≤ 0.5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Bộ sản phẩm Eco Wooden Series được sản xuất theo công nghệ mới. Kích thước 200x1000 dễ dàng thi công và phù hợp với nhiều không gian. Họa tiết vân gỗ sắc nét trên bề mặt mờ, hiệu ứng theo từng thớ gỗ giúp mang lại cảm giác tự nhiên nhất cho không gian sử dụng.",
+   "images": [
+    "img/20100TC1101.webp"
+   ]
+  },
+  {
+   "code": "20100TC1102",
+   "col": "wooden",
+   "order": 7,
+   "hot": false,
+   "price": 368000,
+   "unit": "m²",
+   "w": 200,
+   "l": 1000,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 6,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "E ≤ 0.5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Bộ sản phẩm Eco Wooden Series được sản xuất theo công nghệ mới. Kích thước 200x1000 dễ dàng thi công và phù hợp với nhiều không gian. Họa tiết vân gỗ sắc nét trên bề mặt mờ, hiệu ứng theo từng thớ gỗ giúp mang lại cảm giác tự nhiên nhất cho không gian sử dụng.",
+   "images": [
+    "img/20100TC1102.webp"
+   ]
+  },
+  {
+   "code": "20100TC1105",
+   "col": "wooden",
+   "order": 8,
+   "hot": false,
+   "price": 368000,
+   "unit": "m²",
+   "w": 200,
+   "l": 1000,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 6,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "E ≤ 0.5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Bộ sản phẩm Eco Wooden Series được sản xuất theo công nghệ mới. Kích thước 200x1000 dễ dàng thi công và phù hợp với nhiều không gian. Họa tiết vân gỗ sắc nét trên bề mặt mờ, hiệu ứng theo từng thớ gỗ giúp mang lại cảm giác tự nhiên nhất cho không gian sử dụng.",
+   "images": [
+    "img/20100TC1105.webp"
+   ]
+  },
+  {
+   "code": "20100TC1107",
+   "col": "wooden",
+   "order": 9,
+   "hot": false,
+   "price": 368000,
+   "unit": "m²",
+   "w": 200,
+   "l": 1000,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 6,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "E ≤ 0.5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Bộ sản phẩm Eco Wooden Series được sản xuất theo công nghệ mới. Kích thước 200x1000 dễ dàng thi công và phù hợp với nhiều không gian. Họa tiết vân gỗ sắc nét trên bề mặt mờ, hiệu ứng theo từng thớ gỗ giúp mang lại cảm giác tự nhiên nhất cho không gian sử dụng.",
+   "images": [
+    "img/20100TC1107.webp"
+   ]
+  },
+  {
+   "code": "20100TC1109",
+   "col": "wooden",
+   "order": 10,
+   "hot": false,
+   "price": 368000,
+   "unit": "m²",
+   "w": 200,
+   "l": 1000,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 6,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "E ≤ 0.5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Bộ sản phẩm Eco Wooden Series được sản xuất theo công nghệ mới. Kích thước 200x1000 dễ dàng thi công và phù hợp với nhiều không gian. Họa tiết vân gỗ sắc nét trên bề mặt mờ, hiệu ứng theo từng thớ gỗ giúp mang lại cảm giác tự nhiên nhất cho không gian sử dụng.",
+   "images": [
+    "img/20100TC1109.webp"
+   ]
+  },
+  {
+   "code": "150ECMDP07F",
+   "col": "decor",
+   "order": 1,
+   "hot": true,
+   "price": 675000,
+   "unit": "m²",
+   "w": 150,
+   "l": 150,
+   "t": null,
+   "m2Box": 1,
+   "pcsBox": 44,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "<0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/150ECMDP07F.webp"
+   ]
+  },
+  {
+   "code": "150ECMDP08F",
+   "col": "decor",
+   "order": 2,
+   "hot": true,
+   "price": 675000,
+   "unit": "m²",
+   "w": 150,
+   "l": 150,
+   "t": null,
+   "m2Box": 1,
+   "pcsBox": 44,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "<0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/150ECMDP08F.webp"
+   ]
+  },
+  {
+   "code": "150ECMDP12F",
+   "col": "decor",
+   "order": 3,
+   "hot": true,
+   "price": 675000,
+   "unit": "m²",
+   "w": 150,
+   "l": 150,
+   "t": null,
+   "m2Box": 1,
+   "pcsBox": 44,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "<0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/150ECMDP12F.webp"
+   ]
+  },
+  {
+   "code": "300NOSA3349",
+   "col": "decor",
+   "order": 4,
+   "hot": false,
+   "price": 368000,
+   "unit": "m²",
+   "w": 300,
+   "l": 300,
+   "t": 9,
+   "m2Box": 0.99,
+   "pcsBox": 11,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "",
+   "images": [
+    "img/300NOSA3349.webp"
+   ]
+  },
+  {
+   "code": "300NOSA3350",
+   "col": "decor",
+   "order": 5,
+   "hot": false,
+   "price": 368000,
+   "unit": "m²",
+   "w": 300,
+   "l": 300,
+   "t": 9,
+   "m2Box": 0.99,
+   "pcsBox": 11,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "",
+   "images": [
+    "img/300NOSA3350.webp"
+   ]
+  },
+  {
+   "code": "400NOMA4401",
+   "col": "decor",
+   "order": 6,
+   "hot": false,
+   "price": 375000,
+   "unit": "m²",
+   "w": 400,
+   "l": 400,
+   "t": 9,
+   "m2Box": 0.96,
+   "pcsBox": 6,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "",
+   "images": [
+    "img/400NOMA4401.webp"
+   ]
+  },
+  {
+   "code": "400NOMA4402",
+   "col": "decor",
+   "order": 7,
+   "hot": false,
+   "price": 375000,
+   "unit": "m²",
+   "w": 400,
+   "l": 400,
+   "t": 9,
+   "m2Box": 0.96,
+   "pcsBox": 6,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "",
+   "images": [
+    "img/400NOMA4402.webp"
+   ]
+  },
+  {
+   "code": "200NOVE2206",
+   "col": "decor",
+   "order": 8,
+   "hot": false,
+   "price": 330000,
+   "unit": "m²",
+   "w": 200,
+   "l": 200,
+   "t": 9.4,
+   "m2Box": 1,
+   "pcsBox": 25,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "Một góc bếp hay mảng tường nhà tắm cần vật liệu ít thấm, dễ lau và bền với chất tẩy rửa; mã Decor 20x20 cm này đáp ứng đủ nhờ xương porcelain hút nước dưới 0,5% và men kháng hóa chất. Họa tiết Decor cũng hợp làm vách nhấn phòng khách, hành lang.",
+   "images": [
+    "img/200NOVE2206.webp"
+   ]
+  },
+  {
+   "code": "200NOVE2209",
+   "col": "decor",
+   "order": 9,
+   "hot": false,
+   "price": 330000,
+   "unit": "m²",
+   "w": 200,
+   "l": 200,
+   "t": 9.4,
+   "m2Box": 1,
+   "pcsBox": 25,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "Họa tiết Decor trên nền mờ êm mắt cho mảng tường có điểm nhấn mà không gây chói. Viên 20x20 cm dày 9,4 mm, chịu lực tốt, men kháng hóa chất và chống cháy. Hợp tường bếp, nhà tắm và vách trang trí trong nhà.",
+   "images": [
+    "img/200NOVE2209.webp"
+   ]
+  },
+  {
+   "code": "4080EC230",
+   "col": "decor",
+   "order": 10,
+   "hot": false,
+   "price": 470000,
+   "unit": "m²",
+   "w": 400,
+   "l": 800,
+   "t": null,
+   "m2Box": 1.92,
+   "pcsBox": 6,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "<0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/4080EC230.webp"
+   ]
+  },
+  {
+   "code": "612NOLA612006",
+   "col": "concrete",
+   "order": 1,
+   "hot": true,
+   "price": 473000,
+   "unit": "m²",
+   "w": 600,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 2,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "",
+   "images": [
+    "img/612NOLA612006.webp"
+   ]
+  },
+  {
+   "code": "4080DI12M",
+   "col": "concrete",
+   "order": 2,
+   "hot": true,
+   "price": 435000,
+   "unit": "m²",
+   "w": 400,
+   "l": 800,
+   "t": 9,
+   "m2Box": 1.6,
+   "pcsBox": 5,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "9",
+   "water": "0,07%",
+   "slip": "R10",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Khổ 40x80 cm dùng được cả lát sàn và ốp tường; viên dày 9 mm. Độ hút nước 0,07%, xương porcelain kháng ẩm tốt. Chống trầy rất tốt nhờ độ cứng Mohs 9. Chống trượt R10 hợp bếp, sảnh. Vân bê tông mộc mạc, tối giản trên bề mặt matt mờ, nhìn êm và không chói. Gợi ý: phòng khách, bếp, phòng làm việc, phòng ngủ và WC.",
+   "images": [
+    "img/4080DI12M.webp"
+   ]
+  },
+  {
+   "code": "3060KIH60310A",
+   "col": "concrete",
+   "order": 3,
+   "hot": true,
+   "price": 315000,
+   "unit": "m²",
+   "w": 300,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "E <0,5%",
+   "slip": "R10",
+   "feats": [
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Chống trượt R10 giúp mẫu gạch vân xi măng 30x60 này phù hợp khu vực dễ ẩm như bếp, nhà tắm hay sảnh. Bề mặt matt mờ, êm mắt, phong cách tối giản. Xương porcelain dày 10 mm, hút nước dưới 0,5%.",
+   "images": [
+    "img/3060KIH60310A.webp"
+   ]
+  },
+  {
+   "code": "3060KIHT12",
+   "col": "concrete",
+   "order": 4,
+   "hot": false,
+   "price": 315000,
+   "unit": "m²",
+   "w": 300,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "E <0,5%",
+   "slip": "R9",
+   "feats": [
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Khổ 30x60 vân xi măng, bề mặt matt, phù hợp cả lát sàn lẫn ốp tường cho không gian công nghiệp, tối giản. Gạch dày 10 mm, xương porcelain hút nước dưới 0,5%, chống trượt R9, dùng được cả ngoài trời cho mảng ốp tường.",
+   "images": [
+    "img/3060KIHT12.webp"
+   ]
+  },
+  {
+   "code": "3060KIHT13",
+   "col": "concrete",
+   "order": 5,
+   "hot": false,
+   "price": 315000,
+   "unit": "m²",
+   "w": 300,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "E <0,5%",
+   "slip": "R9",
+   "feats": [
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Hiệu ứng bê tông trên bề mặt matt mang lại vẻ thô mộc, hiện đại cho quán cà phê, văn phòng hay nhà phố. Khổ 30x60 linh hoạt, lát sàn hay ốp tường đều hợp. Xương porcelain dày 10 mm, gần như không thấm.",
+   "images": [
+    "img/3060KIHT13.webp"
+   ]
+  },
+  {
+   "code": "3060VI3605",
+   "col": "concrete",
+   "order": 6,
+   "hot": false,
+   "price": 373000,
+   "unit": "m²",
+   "w": 300,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "E <0,5%",
+   "slip": "R10",
+   "feats": [
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/3060VI3605.webp"
+   ]
+  },
+  {
+   "code": "3060VI3606",
+   "col": "concrete",
+   "order": 7,
+   "hot": false,
+   "price": 373000,
+   "unit": "m²",
+   "w": 300,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "E <0,5%",
+   "slip": "R10",
+   "feats": [
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/3060VI3606.webp"
+   ]
+  },
+  {
+   "code": "3060VI3607",
+   "col": "concrete",
+   "order": 8,
+   "hot": false,
+   "price": 373000,
+   "unit": "m²",
+   "w": 300,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "E <0,5%",
+   "slip": "R10",
+   "feats": [
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/3060VI3607.webp"
+   ]
+  },
+  {
+   "code": "3060VI3608",
+   "col": "concrete",
+   "order": 9,
+   "hot": false,
+   "price": 373000,
+   "unit": "m²",
+   "w": 300,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "E <0,5%",
+   "slip": "R10",
+   "feats": [
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/3060VI3608.webp"
+   ]
+  },
+  {
+   "code": "3060VIVG3661C",
+   "col": "concrete",
+   "order": 10,
+   "hot": false,
+   "price": 373000,
+   "unit": "m²",
+   "w": 300,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "E <0,5%",
+   "slip": "R10",
+   "feats": [
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/3060VIVG3661C.webp"
+   ]
+  },
+  {
+   "code": "612LONOIV",
+   "col": "marble",
+   "order": 1,
+   "hot": true,
+   "price": 510000,
+   "unit": "m²",
+   "w": 600,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 2,
+   "origin": "Việt Nam",
+   "surface": "Baby Skin",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/612LONOIV.webp"
+   ]
+  },
+  {
+   "code": "4080DI11S",
+   "col": "marble",
+   "order": 2,
+   "hot": true,
+   "price": 450000,
+   "unit": "m²",
+   "w": 400,
+   "l": 800,
+   "t": 9,
+   "m2Box": 1.6,
+   "pcsBox": 5,
+   "origin": "Việt Nam",
+   "surface": "Baby Skin",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "8",
+   "water": "0,07%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Bề mặt Baby Skin mịn, mềm mắt, mang vân marble như đá cẩm thạch. Viên 40x80 cm dày 9 mm dùng được cả lát sàn và ốp tường. Độ hút nước 0,07%, Mohs 8 chống trầy rất tốt. Men kháng hóa chất, chống bám bụi nên dễ lau. Gợi ý: phòng khách, bếp, phòng làm việc, phòng ngủ.",
+   "images": [
+    "img/4080DI11S.webp"
+   ]
+  },
+  {
+   "code": "612PXALC1",
+   "col": "marble",
+   "order": 3,
+   "hot": true,
+   "price": 660000,
+   "unit": "m²",
+   "w": 600,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 2,
+   "origin": "Malaysia",
+   "surface": "Polished",
+   "type": "Porcelain",
+   "color": "Xám",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "Series ALCHEMY. Sắc Xám trung tính và bề mặt bóng kiếng trên khổ 60x120 cm tạo nên không gian sống tĩnh lặng nhưng đẳng cấp. Xương gạch đặc chắc chịu tải nặng, kháng thấm bền bỉ.",
+   "images": [
+    "img/612PXALC1.webp"
+   ]
+  },
+  {
+   "code": "612PXALC2",
+   "col": "marble",
+   "order": 4,
+   "hot": false,
+   "price": 660000,
+   "unit": "m²",
+   "w": 600,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 2,
+   "origin": "Malaysia",
+   "surface": "Polished",
+   "type": "Porcelain",
+   "color": "Xám nhạt",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "Series ALCHEMY. Tông Xám nhạt thanh lịch trên khổ 60x120 cm giúp giảm đường ron, mang lại vẻ đẹp liền mạch như đá cẩm thạch nguyên khối. Phù hợp phòng khách lớn hay sảnh khách sạn cao cấp.",
+   "images": [
+    "img/612PXALC2.webp"
+   ]
+  },
+  {
+   "code": "612PXALC3",
+   "col": "marble",
+   "order": 5,
+   "hot": false,
+   "price": 660000,
+   "unit": "m²",
+   "w": 600,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 2,
+   "origin": "Malaysia",
+   "surface": "Polished",
+   "type": "Porcelain",
+   "color": "Kem đậm",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "Series ALCHEMY. Sắc Kem đậm nồng ấm trên khổ 60x120 cm giúp không gian đại sảnh bừng sáng và ấm cúng. Xương Porcelain nén áp lực lớn, bền bỉ trước mật độ đi lại dày.",
+   "images": [
+    "img/612PXALC3.webp"
+   ]
+  },
+  {
+   "code": "612PXALC4",
+   "col": "marble",
+   "order": 6,
+   "hot": false,
+   "price": 660000,
+   "unit": "m²",
+   "w": 600,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 2,
+   "origin": "Malaysia",
+   "surface": "Polished",
+   "type": "Porcelain",
+   "color": "Đen",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "Series ALCHEMY. Sắc Đen sâu thẳm trên khổ lớn 60x120 cm, tạo điểm nhấn mạnh mẽ cho sảnh biệt thự hay vách trang trí quầy lễ tân. Xương đá Porcelain siêu đặc chắc.",
+   "images": [
+    "img/612PXALC4.webp"
+   ]
+  },
+  {
+   "code": "8080CA111",
+   "col": "marble",
+   "order": 7,
+   "hot": false,
+   "price": 357000,
+   "unit": "m²",
+   "w": 800,
+   "l": 800,
+   "t": 10,
+   "m2Box": null,
+   "pcsBox": null,
+   "origin": "",
+   "surface": "",
+   "type": "",
+   "color": "",
+   "mohs": "7",
+   "water": "E ≤ 0.5%",
+   "slip": "",
+   "feats": [],
+   "desc": "",
+   "images": [
+    "img/8080CA111.webp"
+   ]
+  },
+  {
+   "code": "120TT12M37",
+   "col": "marble",
+   "order": 8,
+   "hot": false,
+   "price": 1320000,
+   "unit": "m²",
+   "w": 1200,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 1,
+   "origin": "Trung Quốc",
+   "surface": "Baby Skin",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "E <0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời",
+    "Thân thiện môi trường"
+   ],
+   "desc": "",
+   "images": [
+    "img/120TT12M37.webp"
+   ]
+  },
+  {
+   "code": "120TTXT12013",
+   "col": "marble",
+   "order": 9,
+   "hot": false,
+   "price": 1080000,
+   "unit": "m²",
+   "w": 1200,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 2.88,
+   "pcsBox": 2,
+   "origin": "Trung Quốc",
+   "surface": "Polished",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "7",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "",
+   "images": [
+    "img/120TTXT12013.webp"
+   ]
+  },
+  {
+   "code": "120TTXT12016",
+   "col": "marble",
+   "order": 10,
+   "hot": false,
+   "price": 1080000,
+   "unit": "m²",
+   "w": 1200,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 2.88,
+   "pcsBox": 2,
+   "origin": "Trung Quốc",
+   "surface": "Polished",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "7",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "",
+   "images": [
+    "img/120TTXT12016.webp"
+   ]
+  },
+  {
+   "code": "6060AC3111B",
+   "col": "mono",
+   "order": 1,
+   "hot": true,
+   "price": 668000,
+   "unit": "m²",
+   "w": 600,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 3,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "Trắng",
+   "mohs": "8",
+   "water": "< 0,5%",
+   "slip": "R10",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "",
+   "images": [
+    "img/6060AC3111B.webp"
+   ]
+  },
+  {
+   "code": "6060FRM06",
+   "col": "mono",
+   "order": 2,
+   "hot": true,
+   "price": 275000,
+   "unit": "m²",
+   "w": 600,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 4,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "Trắng",
+   "mohs": "6",
+   "water": "E <0,5%",
+   "slip": "R10",
+   "feats": [
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/6060FRM06.webp"
+   ]
+  },
+  {
+   "code": "6060HL6621M",
+   "col": "mono",
+   "order": 3,
+   "hot": true,
+   "price": 260000,
+   "unit": "m²",
+   "w": 600,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 4,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "Trắng",
+   "mohs": "6",
+   "water": "E <0,5%",
+   "slip": "R10",
+   "feats": [
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/6060HL6621M.webp"
+   ]
+  },
+  {
+   "code": "6060KI6057B",
+   "col": "mono",
+   "order": 4,
+   "hot": false,
+   "price": 315000,
+   "unit": "m²",
+   "w": 600,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 4,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "FullBody",
+   "color": "",
+   "mohs": "6",
+   "water": "E <0,5%",
+   "slip": "R9",
+   "feats": [
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Gạch đơn sắc khổ 60x60, bề mặt matt trơn mịn, phù hợp không gian tối giản cần mặt sàn sạch sẽ, liền lạc. Xương đồng chất (full body) dày 10 mm, đồng nhất từ mặt đến đáy viên. Hút nước dưới 0,5%, chịu lực tốt, chống cháy, Mohs 6.",
+   "images": [
+    "img/6060KI6057B.webp"
+   ]
+  },
+  {
+   "code": "6060KI6057C",
+   "col": "mono",
+   "order": 5,
+   "hot": false,
+   "price": 315000,
+   "unit": "m²",
+   "w": 600,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 4,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "FullBody",
+   "color": "",
+   "mohs": "6",
+   "water": "E <0,5%",
+   "slip": "R9",
+   "feats": [
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Bề mặt mono matt giúp mẫu gạch 60x60 dễ đồng hành với nhiều không gian hiện đại. Xương full body đồng chất: nếu sứt mẻ cạnh cũng khó lộ khuyết điểm. Viên dày 10 mm, hút nước dưới 0,5%, R9 phù hợp phòng khách, phòng ngủ, showroom.",
+   "images": [
+    "img/6060KI6057C.webp"
+   ]
+  },
+  {
+   "code": "6060YMP5000",
+   "col": "mono",
+   "order": 6,
+   "hot": false,
+   "price": 248000,
+   "unit": "m²",
+   "w": 600,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 4,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "7",
+   "water": "E ≤ 0.5%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Dòng sản phẩm có 6 face vân khác nhau, mặt sàn tự nhiên, không lặp mẫu.",
+   "images": [
+    "img/6060YMP5000.webp"
+   ]
+  },
+  {
+   "code": "3060LP4802",
+   "col": "mono",
+   "order": 7,
+   "hot": false,
+   "price": 368000,
+   "unit": "m²",
+   "w": 298,
+   "l": 598,
+   "t": 8.5,
+   "m2Box": 1.98,
+   "pcsBox": 11,
+   "origin": "Việt Nam",
+   "surface": "Polished",
+   "type": "Porcelain",
+   "color": "Kem",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/3060LP4802.webp"
+   ]
+  },
+  {
+   "code": "3060LP4803",
+   "col": "mono",
+   "order": 8,
+   "hot": false,
+   "price": 368000,
+   "unit": "m²",
+   "w": 298,
+   "l": 598,
+   "t": 8.5,
+   "m2Box": 1.98,
+   "pcsBox": 11,
+   "origin": "Việt Nam",
+   "surface": "Polished",
+   "type": "Porcelain",
+   "color": "Kem",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/3060LP4803.webp"
+   ]
+  },
+  {
+   "code": "3060LP4804",
+   "col": "mono",
+   "order": 9,
+   "hot": false,
+   "price": 383000,
+   "unit": "m²",
+   "w": 298,
+   "l": 598,
+   "t": 8.5,
+   "m2Box": 1.98,
+   "pcsBox": 11,
+   "origin": "Việt Nam",
+   "surface": "Polished",
+   "type": "Porcelain",
+   "color": "Xanh",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/3060LP4804.webp"
+   ]
+  },
+  {
+   "code": "3060LP4805",
+   "col": "mono",
+   "order": 10,
+   "hot": false,
+   "price": 383000,
+   "unit": "m²",
+   "w": 298,
+   "l": 598,
+   "t": 8.5,
+   "m2Box": 1.98,
+   "pcsBox": 11,
+   "origin": "Việt Nam",
+   "surface": "Polished",
+   "type": "Porcelain",
+   "color": "Xanh",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/3060LP4805.webp"
+   ]
+  },
+  {
+   "code": "6060CIVORY",
+   "col": "stone",
+   "order": 1,
+   "hot": true,
+   "price": 375000,
+   "unit": "m²",
+   "w": 600,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 4,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "Kem",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/6060CIVORY.webp"
+   ]
+  },
+  {
+   "code": "6060DLBIZAW",
+   "col": "stone",
+   "order": 2,
+   "hot": true,
+   "price": 583000,
+   "unit": "m²",
+   "w": 600,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 4,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "Kem",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Lấy cảm hứng từ vẻ đẹp đảo Ibiza rạng rỡ, sắc Kem (Ibiza White) tinh khôi khơi gợi sự tĩnh lặng và sang trọng. Xương nén đặc chịu lực tốt giữ mặt sàn 60x60 cm luôn phẳng mịn và kháng ẩm mốc nhờ độ hút nước rất thấp.",
+   "images": [
+    "img/6060DLBIZAW.webp"
+   ]
+  },
+  {
+   "code": "120TTFL12HE1",
+   "col": "stone",
+   "order": 3,
+   "hot": true,
+   "price": 1320000,
+   "unit": "m²",
+   "w": 1200,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 2.88,
+   "pcsBox": 2,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/120TTFL12HE1.webp"
+   ]
+  },
+  {
+   "code": "157027RS",
+   "col": "stone",
+   "order": 4,
+   "hot": false,
+   "price": 900000,
+   "unit": "m²",
+   "w": 750,
+   "l": 1500,
+   "t": 10,
+   "m2Box": 2.25,
+   "pcsBox": 2,
+   "origin": "",
+   "surface": "",
+   "type": "",
+   "color": "",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/157027RS.webp"
+   ]
+  },
+  {
+   "code": "1632FS123NC",
+   "col": "stone",
+   "order": 5,
+   "hot": false,
+   "price": 4000000,
+   "unit": "m²",
+   "w": 1600,
+   "l": 3200,
+   "t": 9,
+   "m2Box": 5.12,
+   "pcsBox": 1,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời",
+    "Thân thiện môi trường"
+   ],
+   "desc": "",
+   "images": [
+    "img/1632FS123NC.webp"
+   ]
+  },
+  {
+   "code": "1632TTFL177G",
+   "col": "stone",
+   "order": 6,
+   "hot": false,
+   "price": 4000000,
+   "unit": "m²",
+   "w": 1600,
+   "l": 3200,
+   "t": 9,
+   "m2Box": 5.12,
+   "pcsBox": 1,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh",
+    "Trong nhà & ngoài trời",
+    "Thân thiện môi trường"
+   ],
+   "desc": "",
+   "images": [
+    "img/1632TTFL177G.webp"
+   ]
+  },
+  {
+   "code": "1632TTFS127DM",
+   "col": "stone",
+   "order": 7,
+   "hot": false,
+   "price": 4000000,
+   "unit": "m²",
+   "w": 1600,
+   "l": 3200,
+   "t": 9,
+   "m2Box": 5.12,
+   "pcsBox": 1,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời",
+    "Thân thiện môi trường"
+   ],
+   "desc": "",
+   "images": [
+    "img/1632TTFS127DM.webp"
+   ]
+  },
+  {
+   "code": "1632TTXT1211M",
+   "col": "stone",
+   "order": 8,
+   "hot": false,
+   "price": 12000000,
+   "unit": "m²",
+   "w": 1600,
+   "l": 3200,
+   "t": 9,
+   "m2Box": 5.12,
+   "pcsBox": 1,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời",
+    "Thân thiện môi trường"
+   ],
+   "desc": "",
+   "images": [
+    "img/1632TTXT1211M.webp"
+   ]
+  },
+  {
+   "code": "3060CMTIVORY",
+   "col": "stone",
+   "order": 9,
+   "hot": false,
+   "price": 368000,
+   "unit": "m²",
+   "w": 300,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "Kem",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/3060CMTIVORY.webp"
+   ]
+  },
+  {
+   "code": "3060CMTWHITE",
+   "col": "stone",
+   "order": 10,
+   "hot": false,
+   "price": 368000,
+   "unit": "m²",
+   "w": 300,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "Trắng",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/3060CMTWHITE.webp"
+   ]
+  },
+  {
+   "code": "2131IN21403",
+   "col": "mosaic",
+   "order": 1,
+   "hot": true,
+   "price": 945000,
+   "unit": "m²",
+   "w": 214,
+   "l": 310,
+   "t": 7,
+   "m2Box": 1,
+   "pcsBox": 15,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "<0,5%",
+   "slip": "R10",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh"
+   ],
+   "desc": "Dòng gray cemento lấy cảm hứng từ những mảng tường xi măng, mang lại vẻ đẹp tối giản và chiều sâu không gian với những vết loang màu tự nhiên. Gạch trang trí cao cấp với xương Porcelain, dùng tốt trong mọi không gian với độ bền vượt trội.",
+   "images": [
+    "img/2131IN21403.webp"
+   ]
+  },
+  {
+   "code": "2131IN21405",
+   "col": "mosaic",
+   "order": 2,
+   "hot": true,
+   "price": 945000,
+   "unit": "m²",
+   "w": 214,
+   "l": 310,
+   "t": 7,
+   "m2Box": 1,
+   "pcsBox": 15,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "<0,5%",
+   "slip": "R10",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh"
+   ],
+   "desc": "Dòng gray cemento lấy cảm hứng từ những mảng tường xi măng, mang lại vẻ đẹp tối giản và chiều sâu không gian với những vết loang màu tự nhiên. Gạch trang trí cao cấp với xương Porcelain, dùng tốt trong mọi không gian với độ bền vượt trội.",
+   "images": [
+    "img/2131IN21405.webp"
+   ]
+  },
+  {
+   "code": "2131IN21406",
+   "col": "mosaic",
+   "order": 3,
+   "hot": true,
+   "price": 945000,
+   "unit": "m²",
+   "w": 214,
+   "l": 310,
+   "t": 7,
+   "m2Box": 1,
+   "pcsBox": 15,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "<0,5%",
+   "slip": "R10",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh"
+   ],
+   "desc": "Dòng gray cemento lấy cảm hứng từ những mảng tường xi măng, mang lại vẻ đẹp tối giản và chiều sâu không gian với những vết loang màu tự nhiên. Gạch trang trí cao cấp với xương Porcelain, dùng tốt trong mọi không gian với độ bền vượt trội.",
+   "images": [
+    "img/2131IN21406.webp"
+   ]
+  },
+  {
+   "code": "300INMX03",
+   "col": "mosaic",
+   "order": 4,
+   "hot": false,
+   "price": 1020000,
+   "unit": "m²",
+   "w": 285,
+   "l": 293,
+   "t": 7,
+   "m2Box": 1,
+   "pcsBox": 12,
+   "origin": "Trung Quốc",
+   "surface": "Glossy",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "",
+   "slip": "",
+   "feats": [],
+   "desc": "Dòng gray cemento lấy cảm hứng từ những mảng tường xi măng, mang lại vẻ đẹp tối giản và chiều sâu không gian với những vết loang màu tự nhiên. Gạch trang trí cao cấp với xương Porcelain, dùng tốt trong mọi không gian với độ bền vượt trội.",
+   "images": [
+    "img/300INMX03.webp"
+   ]
+  },
+  {
+   "code": "300INMX04",
+   "col": "mosaic",
+   "order": 5,
+   "hot": false,
+   "price": 1020000,
+   "unit": "m²",
+   "w": 285,
+   "l": 293,
+   "t": 7,
+   "m2Box": 1,
+   "pcsBox": 12,
+   "origin": "Trung Quốc",
+   "surface": "Glossy",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "",
+   "slip": "",
+   "feats": [],
+   "desc": "Dòng gray cemento lấy cảm hứng từ những mảng tường xi măng, mang lại vẻ đẹp tối giản và chiều sâu không gian với những vết loang màu tự nhiên. Gạch trang trí cao cấp với xương Porcelain, dùng tốt trong mọi không gian với độ bền vượt trội.",
+   "images": [
+    "img/300INMX04.webp"
+   ]
+  },
+  {
+   "code": "300INMX07",
+   "col": "mosaic",
+   "order": 6,
+   "hot": false,
+   "price": 1020000,
+   "unit": "m²",
+   "w": 285,
+   "l": 293,
+   "t": 7,
+   "m2Box": 1,
+   "pcsBox": 12,
+   "origin": "Trung Quốc",
+   "surface": "Glossy",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "",
+   "slip": "",
+   "feats": [],
+   "desc": "Dòng gray cemento lấy cảm hứng từ những mảng tường xi măng, mang lại vẻ đẹp tối giản và chiều sâu không gian với những vết loang màu tự nhiên. Gạch trang trí cao cấp với xương Porcelain, dùng tốt trong mọi không gian với độ bền vượt trội.",
+   "images": [
+    "img/300INMX07.webp"
+   ]
+  },
+  {
+   "code": "300INMX08",
+   "col": "mosaic",
+   "order": 7,
+   "hot": false,
+   "price": 1020000,
+   "unit": "m²",
+   "w": 285,
+   "l": 293,
+   "t": 7,
+   "m2Box": 1,
+   "pcsBox": 12,
+   "origin": "Trung Quốc",
+   "surface": "Glossy",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "",
+   "slip": "",
+   "feats": [],
+   "desc": "Dòng gray cemento lấy cảm hứng từ những mảng tường xi măng, mang lại vẻ đẹp tối giản và chiều sâu không gian với những vết loang màu tự nhiên. Gạch trang trí cao cấp với xương Porcelain, dùng tốt trong mọi không gian với độ bền vượt trội.",
+   "images": [
+    "img/300INMX08.webp"
+   ]
+  },
+  {
+   "code": "XFB90011",
+   "col": "mosaic",
+   "order": 8,
+   "hot": false,
+   "price": 930000,
+   "unit": "m²",
+   "w": 300,
+   "l": 300,
+   "t": 5,
+   "m2Box": 1,
+   "pcsBox": 12,
+   "origin": "Trung Quốc",
+   "surface": "Polished",
+   "type": "Porcelain",
+   "color": "Xanh",
+   "mohs": "",
+   "water": "",
+   "slip": "",
+   "feats": [
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/XFB90011.webp"
+   ]
+  },
+  {
+   "code": "300DSM701",
+   "col": "mosaic",
+   "order": 9,
+   "hot": false,
+   "price": 420000,
+   "unit": "m²",
+   "w": 306,
+   "l": 306,
+   "t": 6,
+   "m2Box": 2.06,
+   "pcsBox": 22,
+   "origin": "Trung Quốc",
+   "surface": "Glossy",
+   "type": "Mosaic",
+   "color": "",
+   "mohs": "",
+   "water": "",
+   "slip": "",
+   "feats": [],
+   "desc": "",
+   "images": [
+    "img/300DSM701.webp"
+   ]
+  },
+  {
+   "code": "300IN22FW20A",
+   "col": "mosaic",
+   "order": 10,
+   "hot": false,
+   "price": 900000,
+   "unit": "m²",
+   "w": 296,
+   "l": 300,
+   "t": 9,
+   "m2Box": 1.78,
+   "pcsBox": 20,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "<0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/300IN22FW20A.webp"
+   ]
+  },
+  {
+   "code": "1025DS00",
+   "col": "subway",
+   "order": 1,
+   "hot": true,
+   "price": 135000,
+   "unit": "m²",
+   "w": 100,
+   "l": 250,
+   "t": null,
+   "m2Box": 1,
+   "pcsBox": 40,
+   "origin": "Việt Nam",
+   "surface": "Polished",
+   "type": "Ceramics",
+   "color": "",
+   "mohs": "",
+   "water": "<30%",
+   "slip": "",
+   "feats": [
+    "Dễ vệ sinh"
+   ],
+   "desc": "",
+   "images": [
+    "img/1025DS00.webp"
+   ]
+  },
+  {
+   "code": "125ECP00",
+   "col": "subway",
+   "order": 2,
+   "hot": true,
+   "price": 729000,
+   "unit": "m²",
+   "w": 125,
+   "l": 125,
+   "t": null,
+   "m2Box": 1,
+   "pcsBox": 64,
+   "origin": "Trung Quốc",
+   "surface": "Polished",
+   "type": "Semi Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "<1%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Gạch trang trí subway 125x125 nhập khẩu, màu sắc tươi sáng kết hợp với bề mặt gợn sóng dịu dàng, mang lại hiệu ứng tươi vui và năng động cho không gian nội thất.",
+   "images": [
+    "img/125ECP00.webp"
+   ]
+  },
+  {
+   "code": "125ECP04B",
+   "col": "subway",
+   "order": 3,
+   "hot": true,
+   "price": 729000,
+   "unit": "m²",
+   "w": 100,
+   "l": 100,
+   "t": null,
+   "m2Box": 1,
+   "pcsBox": 64,
+   "origin": "Trung Quốc",
+   "surface": "Polished",
+   "type": "Semi Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "<1%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Gạch trang trí subway 125x125 nhập khẩu, màu sắc tươi sáng kết hợp với bề mặt gợn sóng dịu dàng, mang lại hiệu ứng tươi vui và năng động cho không gian nội thất.",
+   "images": [
+    "img/125ECP04B.webp"
+   ]
+  },
+  {
+   "code": "125ECP05",
+   "col": "subway",
+   "order": 4,
+   "hot": false,
+   "price": 729000,
+   "unit": "m²",
+   "w": 100,
+   "l": 100,
+   "t": null,
+   "m2Box": 1,
+   "pcsBox": 64,
+   "origin": "Trung Quốc",
+   "surface": "Polished",
+   "type": "Semi Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "<1%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Gạch trang trí subway 125x125 nhập khẩu, màu sắc tươi sáng kết hợp với bề mặt gợn sóng dịu dàng, mang lại hiệu ứng tươi vui và năng động cho không gian nội thất.",
+   "images": [
+    "img/125ECP05.webp"
+   ]
+  },
+  {
+   "code": "125ECP06",
+   "col": "subway",
+   "order": 5,
+   "hot": false,
+   "price": 729000,
+   "unit": "m²",
+   "w": 100,
+   "l": 100,
+   "t": null,
+   "m2Box": 1,
+   "pcsBox": 64,
+   "origin": "Trung Quốc",
+   "surface": "Polished",
+   "type": "Semi Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "<1%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Gạch trang trí subway 125x125 nhập khẩu, màu sắc tươi sáng kết hợp với bề mặt gợn sóng dịu dàng, mang lại hiệu ứng tươi vui và năng động cho không gian nội thất.",
+   "images": [
+    "img/125ECP06.webp"
+   ]
+  },
+  {
+   "code": "125ECP07",
+   "col": "subway",
+   "order": 6,
+   "hot": false,
+   "price": 729000,
+   "unit": "m²",
+   "w": 100,
+   "l": 100,
+   "t": null,
+   "m2Box": 1,
+   "pcsBox": 64,
+   "origin": "Trung Quốc",
+   "surface": "Polished",
+   "type": "Semi Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "<1%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Gạch trang trí subway 125x125 nhập khẩu, màu sắc tươi sáng kết hợp với bề mặt gợn sóng dịu dàng, mang lại hiệu ứng tươi vui và năng động cho không gian nội thất.",
+   "images": [
+    "img/125ECP07.webp"
+   ]
+  },
+  {
+   "code": "125ECP12",
+   "col": "subway",
+   "order": 7,
+   "hot": false,
+   "price": 729000,
+   "unit": "m²",
+   "w": 100,
+   "l": 100,
+   "t": null,
+   "m2Box": 1,
+   "pcsBox": 64,
+   "origin": "Trung Quốc",
+   "surface": "Polished",
+   "type": "Semi Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "<1%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Gạch trang trí subway 125x125 nhập khẩu, màu sắc tươi sáng kết hợp với bề mặt gợn sóng dịu dàng, mang lại hiệu ứng tươi vui và năng động cho không gian nội thất.",
+   "images": [
+    "img/125ECP12.webp"
+   ]
+  },
+  {
+   "code": "125ECP16",
+   "col": "subway",
+   "order": 8,
+   "hot": false,
+   "price": 729000,
+   "unit": "m²",
+   "w": 100,
+   "l": 100,
+   "t": null,
+   "m2Box": 1,
+   "pcsBox": 64,
+   "origin": "Trung Quốc",
+   "surface": "Polished",
+   "type": "Semi Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "<1%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Gạch trang trí subway 125x125 nhập khẩu, màu sắc tươi sáng kết hợp với bề mặt gợn sóng dịu dàng, mang lại hiệu ứng tươi vui và năng động cho không gian nội thất.",
+   "images": [
+    "img/125ECP16.webp"
+   ]
+  },
+  {
+   "code": "125ECP22",
+   "col": "subway",
+   "order": 9,
+   "hot": false,
+   "price": 729000,
+   "unit": "m²",
+   "w": 100,
+   "l": 100,
+   "t": null,
+   "m2Box": 1,
+   "pcsBox": 64,
+   "origin": "Trung Quốc",
+   "surface": "Polished",
+   "type": "Semi Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "<1%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Gạch trang trí subway 125x125 nhập khẩu, màu sắc tươi sáng kết hợp với bề mặt gợn sóng dịu dàng, mang lại hiệu ứng tươi vui và năng động cho không gian nội thất.",
+   "images": [
+    "img/125ECP22.webp"
+   ]
+  },
+  {
+   "code": "125IN12584G",
+   "col": "subway",
+   "order": 10,
+   "hot": false,
+   "price": 900000,
+   "unit": "m²",
+   "w": 125,
+   "l": 125,
+   "t": null,
+   "m2Box": 1,
+   "pcsBox": 64,
+   "origin": "Trung Quốc",
+   "surface": "Glossy",
+   "type": "",
+   "color": "",
+   "mohs": "",
+   "water": "",
+   "slip": "",
+   "feats": [],
+   "desc": "",
+   "images": [
+    "img/125IN12584G.webp"
+   ]
+  },
+  {
+   "code": "6060NOPO6606",
+   "col": "terrazzo",
+   "order": 1,
+   "hot": true,
+   "price": 338000,
+   "unit": "m²",
+   "w": 600,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 4,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "< 0,5%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "",
+   "images": [
+    "img/6060NOPO6606.webp"
+   ]
+  },
+  {
+   "code": "4080DI52M",
+   "col": "terrazzo",
+   "order": 2,
+   "hot": true,
+   "price": 435000,
+   "unit": "m²",
+   "w": 400,
+   "l": 800,
+   "t": 9,
+   "m2Box": 1.6,
+   "pcsBox": 5,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "9",
+   "water": "0,07%",
+   "slip": "R10",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Gạch 40x80 cm dày 9 mm, độ hút nước 0,07%, xương porcelain kháng ẩm tốt. Bề mặt đạt Mohs 9, chống trầy rất tốt, khó xước khi kéo bàn ghế. R10 hợp bếp, sảnh; dùng được cả trong nhà lẫn ngoài trời. Họa tiết terrazzo trên bề mặt matt mờ, nhìn êm và không chói.",
+   "images": [
+    "img/4080DI52M.webp"
+   ]
+  },
+  {
+   "code": "612ACAS12612",
+   "col": "terrazzo",
+   "order": 3,
+   "hot": true,
+   "price": 660000,
+   "unit": "m²",
+   "w": 600,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 2,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "Kem",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Gạch đồng chất (Fullbody) với độ cứng và độ chống mài mòn vượt trội. Vân Terrazzo đá mài tinh xảo mang lại vẻ đẹp tự nhiên. Kích thước 60x120 cm, độ phẳng tốt, chịu lực cao, ứng dụng trong mọi khu vực ốp lát.",
+   "images": [
+    "img/612ACAS12612.webp"
+   ]
+  },
+  {
+   "code": "808LP1073",
+   "col": "terrazzo",
+   "order": 4,
+   "hot": false,
+   "price": 413000,
+   "unit": "m²",
+   "w": 800,
+   "l": 800,
+   "t": 10,
+   "m2Box": 1.92,
+   "pcsBox": 3,
+   "origin": "Việt Nam",
+   "surface": "Baby Skin",
+   "type": "Porcelain",
+   "color": "Xám",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/808LP1073.webp"
+   ]
+  },
+  {
+   "code": "3060HL117Y",
+   "col": "terrazzo",
+   "order": 5,
+   "hot": false,
+   "price": 302000,
+   "unit": "m²",
+   "w": 300,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "E <0,5%",
+   "slip": "R10",
+   "feats": [
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/3060HL117Y.webp"
+   ]
+  },
+  {
+   "code": "3060HL218Y",
+   "col": "terrazzo",
+   "order": 6,
+   "hot": false,
+   "price": 302000,
+   "unit": "m²",
+   "w": 300,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "E <0,5%",
+   "slip": "R10",
+   "feats": [
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/3060HL218Y.webp"
+   ]
+  },
+  {
+   "code": "3060HL519Y",
+   "col": "terrazzo",
+   "order": 7,
+   "hot": false,
+   "price": 302000,
+   "unit": "m²",
+   "w": 300,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "E <0,5%",
+   "slip": "R10",
+   "feats": [
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/3060HL519Y.webp"
+   ]
+  },
+  {
+   "code": "3060KIHT19A",
+   "col": "terrazzo",
+   "order": 8,
+   "hot": false,
+   "price": 315000,
+   "unit": "m²",
+   "w": 300,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "E <0,5%",
+   "slip": "R9",
+   "feats": [
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Họa tiết terrazzo với những hạt đá nhỏ đan xen trên khổ 30x60 thon gọn, tạo điểm nhấn trẻ trung cho sàn và tường. Bề mặt matt mờ, êm mắt. Phù hợp phòng khách, quán cà phê, cửa hàng.",
+   "images": [
+    "img/3060KIHT19A.webp"
+   ]
+  },
+  {
+   "code": "3060LOTEZO",
+   "col": "terrazzo",
+   "order": 9,
+   "hot": false,
+   "price": 368000,
+   "unit": "m²",
+   "w": 300,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/3060LOTEZO.webp"
+   ]
+  },
+  {
+   "code": "3060YMP8145R",
+   "col": "terrazzo",
+   "order": 10,
+   "hot": false,
+   "price": 240000,
+   "unit": "m²",
+   "w": 300,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 8,
+   "origin": "Việt Nam",
+   "surface": "Glossy",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "E ≤ 0.5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/3060YMP8145R.webp"
+   ]
+  },
+  {
+   "code": "612NOTRAVEN61204",
+   "col": "travertine",
+   "order": 1,
+   "hot": true,
+   "price": 473000,
+   "unit": "m²",
+   "w": 600,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 2,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "6",
+   "water": "< 0,5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy"
+   ],
+   "desc": "",
+   "images": [
+    "img/612NOTRAVEN61204.webp"
+   ]
+  },
+  {
+   "code": "612CCS01",
+   "col": "travertine",
+   "order": 2,
+   "hot": true,
+   "price": 578000,
+   "unit": "m²",
+   "w": 600,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 2,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "Kem",
+   "mohs": "",
+   "water": "E ≤ 0.5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Tái hiện tinh hoa đá Travertine cổ điển trên khổ lớn 60x120, mã gạch màu Kem này mang đến sự quý phái và đẳng cấp. Với bề mặt men khô bền màu và xương Porcelain kháng nước, đây là lựa chọn tuyệt vời để nâng tầm phòng khách và sảnh chính của ngôi nhà.",
+   "images": [
+    "img/612CCS01.webp"
+   ]
+  },
+  {
+   "code": "612CCS02",
+   "col": "travertine",
+   "order": 3,
+   "hot": true,
+   "price": 578000,
+   "unit": "m²",
+   "w": 600,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 2,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "Xám",
+   "mohs": "",
+   "water": "E ≤ 0.5%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Sự giao thoa giữa vân Travertine độc đáo và sắc Xám lịch lãm tạo nên vẻ uy quyền cho không gian nội thất. Kích thước 60x120 cm cùng khả năng chịu lực tốt giúp sản phẩm trở thành lựa chọn hàng đầu cho các sảnh căn hộ cao cấp.",
+   "images": [
+    "img/612CCS02.webp"
+   ]
+  },
+  {
+   "code": "612DI411MC",
+   "col": "travertine",
+   "order": 4,
+   "hot": false,
+   "price": 570000,
+   "unit": "m²",
+   "w": 600,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 2,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "8",
+   "water": "0,30%",
+   "slip": "R10",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Bề mặt matt mờ, êm mắt, ít lộ dấu chân, mang vân đá travertine. Viên 60x120 cm dày 10 mm: khổ lớn, ít ron, mặt sàn liền lạc. Mohs 8, chống trượt R10, dùng được cả trong nhà lẫn ngoài trời. Kháng hóa chất, chống bám bụi, chống cháy, chịu lực tốt.",
+   "images": [
+    "img/612DI411MC.webp"
+   ]
+  },
+  {
+   "code": "612DI412MC",
+   "col": "travertine",
+   "order": 5,
+   "hot": false,
+   "price": 570000,
+   "unit": "m²",
+   "w": 600,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 2,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "8",
+   "water": "0,30%",
+   "slip": "R10",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Định dạng 60x120 cm mang lại diện mạo bề thế và gu thẩm mỹ tinh tế cho gia chủ. Xương Porcelain đặc chắc chịu tải tốt, men bề mặt mờ đạt chuẩn chống trượt R10 và kháng trầy Mohs 8, cho không gian sống phẳng mịn, sang trọng.",
+   "images": [
+    "img/612DI412MC.webp"
+   ]
+  },
+  {
+   "code": "612DI41M",
+   "col": "travertine",
+   "order": 6,
+   "hot": false,
+   "price": 593000,
+   "unit": "m²",
+   "w": 600,
+   "l": 1200,
+   "t": 12,
+   "m2Box": 1.44,
+   "pcsBox": 2,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "Kem",
+   "mohs": "9",
+   "water": "0,30%",
+   "slip": "R10",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Vân đá travertine trên bề mặt matt mờ, nhìn êm và không chói. Viên 60x120 cm dày 12 mm: khổ lớn, ít ron, mặt sàn liền lạc. Mohs 9 chống trầy rất tốt, R10 hợp bếp, sảnh, dùng được cả trong nhà lẫn ngoài trời. Xương porcelain hút nước 0,30%, gần như không thấm.",
+   "images": [
+    "img/612DI41M.webp"
+   ]
+  },
+  {
+   "code": "612DI43M",
+   "col": "travertine",
+   "order": 7,
+   "hot": false,
+   "price": 593000,
+   "unit": "m²",
+   "w": 600,
+   "l": 1200,
+   "t": 12,
+   "m2Box": 1.44,
+   "pcsBox": 2,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "Xám",
+   "mohs": "9",
+   "water": "0,30%",
+   "slip": "R10",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Dễ vệ sinh",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Bề mặt matt mờ, êm mắt, ít lộ dấu chân, mang vân đá travertine. Gạch 60x120 cm dày 12 mm, chịu tải tốt cho nơi đi lại nhiều. Hút nước 0,30%, Mohs 9, R10. Phù hợp phòng khách, bếp, phòng làm việc, phòng ngủ và WC.",
+   "images": [
+    "img/612DI43M.webp"
+   ]
+  },
+  {
+   "code": "612KHP61204",
+   "col": "travertine",
+   "order": 8,
+   "hot": false,
+   "price": 531000,
+   "unit": "m²",
+   "w": 600,
+   "l": 1200,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 2,
+   "origin": "Việt Nam",
+   "surface": "Polished",
+   "type": "Porcelain",
+   "color": "Kem",
+   "mohs": "",
+   "water": "0,50%",
+   "slip": "",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "",
+   "images": [
+    "img/612KHP61204.webp"
+   ]
+  },
+  {
+   "code": "6060KHM662",
+   "col": "travertine",
+   "order": 9,
+   "hot": false,
+   "price": 290000,
+   "unit": "m²",
+   "w": 600,
+   "l": 600,
+   "t": 10,
+   "m2Box": 1.44,
+   "pcsBox": 4,
+   "origin": "Việt Nam",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "Xám",
+   "mohs": "",
+   "water": "0,50%",
+   "slip": "R10",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời"
+   ],
+   "desc": "Cấu trúc xương gạch Porcelain chịu lực tốt và kháng nước hiệu quả là nền tảng vững chắc bảo vệ mặt sàn khỏi ẩm mốc. Lớp men bề mặt mờ tông Xám hiện đại tích hợp chống trượt R10 và kháng hóa chất, rất phù hợp cho sàn phòng khách, bếp hay khu vực WC.",
+   "images": [
+    "img/6060KHM662.webp"
+   ]
+  },
+  {
+   "code": "1632TTXT1207M",
+   "col": "travertine",
+   "order": 10,
+   "hot": false,
+   "price": 12000000,
+   "unit": "m²",
+   "w": 1600,
+   "l": 3200,
+   "t": 9,
+   "m2Box": 5.12,
+   "pcsBox": 1,
+   "origin": "Trung Quốc",
+   "surface": "Matt",
+   "type": "Porcelain",
+   "color": "",
+   "mohs": "",
+   "water": "< 0,5%",
+   "slip": "R9",
+   "feats": [
+    "Kháng hoá chất",
+    "Chống cháy",
+    "Trong nhà & ngoài trời",
+    "Thân thiện môi trường"
+   ],
+   "desc": "",
+   "images": [
+    "img/1632TTXT1207M.webp"
+   ]
+  }
+ ],
+ "tech": [
+  {
+   "group": "Phân biệt xương gạch",
+   "name": "",
+   "desc": "Xương gạch là phần thân viên gạch, quyết định độ bền, độ hút nước và nơi nên dùng. Độ hút nước phân nhóm theo ISO 13006 / TCVN 7745.",
+   "value": "Loại xương | Đặc điểm | Độ hút nước · Nên dùng ở đâu"
+  },
+  {
+   "group": "Phân biệt xương gạch",
+   "name": "Sintered stone (đá nung kết)",
+   "desc": "Thế hệ vật liệu mới: khoáng tự nhiên ép lực rất cao và nung kết ở 1.200–1.300°C thành tấm lớn. Siêu cứng, chịu nhiệt, chống trầy và gần như không thấm.",
+   "value": "Hút nước ≤ 0,1%. Mặt bếp, mặt bàn, lavabo, ốp tường khổ lớn, mặt tiền."
+  },
+  {
+   "group": "Phân biệt xương gạch",
+   "name": "Porcelain (xương sứ)",
+   "desc": "Bột cao lanh, fenspat ép lực cao, nung khoảng 1.200°C. Kết cấu đặc chắc, nặng tay.",
+   "value": "Hút nước ≤ 0,5% (nhóm BIa). Lát sàn, ốp tường, ngoài trời, nơi đông người."
+  },
+  {
+   "group": "Phân biệt xương gạch",
+   "name": "Đồng chất (Full body)",
+   "desc": "Porcelain có màu và vân xuyên suốt từ mặt tới đáy viên, trầy xước không lộ màu khác.",
+   "value": "Hút nước ≤ 0,5% (nhóm BIa). Sảnh, cầu thang, sân, khu thương mại."
+  },
+  {
+   "group": "Phân biệt xương gạch",
+   "name": "Bán sứ (Semi-porcelain)",
+   "desc": "Trung gian giữa ceramic và porcelain, nhẹ hơn, giá mềm hơn.",
+   "value": "Hút nước 0,5–3% (nhóm BIb). Sàn và tường trong nhà."
+  },
+  {
+   "group": "Phân biệt xương gạch",
+   "name": "Ceramic (xương đỏ)",
+   "desc": "Đất sét nung ở nhiệt độ thấp hơn, nhẹ, dễ cắt, màu và hoa văn nằm ở lớp men.",
+   "value": "Lát nền: hút nước 3–10% (BIIa–BIIb). Ốp tường: trên 10% (BIII). Dùng trong nhà."
+  },
+  {
+   "group": "Phân biệt xương gạch",
+   "name": "Tấm lớn (Slab)",
+   "desc": "Porcelain hoặc sintered stone khổ từ 120×240 cm trở lên, dày 6–20 mm, rất ít đường ron.",
+   "value": "Mặt bếp, tường điểm nhấn, sàn khổ lớn liền mạch."
+  },
+  {
+   "group": "Bề mặt gạch",
+   "name": "",
+   "desc": "Cùng một mẫu vân, bề mặt khác nhau cho cảm giác, độ bóng và độ an toàn khác nhau.",
+   "value": "Bề mặt | Mô tả | Đề xuất không gian ứng dụng"
+  },
+  {
+   "group": "Bề mặt gạch",
+   "name": "Matt (mờ)",
+   "desc": "Không phản chiếu ánh sáng, mộc, ít lộ vết bẩn và dấu chân.",
+   "value": "Sàn nhà, phòng tắm, bếp, ngoài trời."
+  },
+  {
+   "group": "Bề mặt gạch",
+   "name": "Baby Skin / Satin (mịn lụa)",
+   "desc": "Mờ nhẹ, mịn như da, sờ êm tay, ánh rất dịu.",
+   "value": "Phòng khách, phòng ngủ, tường."
+  },
+  {
+   "group": "Bề mặt gạch",
+   "name": "Lappato (bán bóng)",
+   "desc": "Mài một phần, xen kẽ vùng bóng và mờ, sang mà không chói.",
+   "value": "Phòng khách, sảnh, showroom."
+  },
+  {
+   "group": "Bề mặt gạch",
+   "name": "Polished (bóng kiếng)",
+   "desc": "Mài bóng toàn phần, phản chiếu như gương, làm không gian sáng và rộng.",
+   "value": "Phòng khách, sảnh. Tránh khu ướt."
+  },
+  {
+   "group": "Bề mặt gạch",
+   "name": "Glossy (bóng men)",
+   "desc": "Lớp men bóng phủ mặt, màu tươi, rất dễ lau.",
+   "value": "Ốp tường bếp, nhà tắm, gạch thẻ."
+  },
+  {
+   "group": "Bề mặt gạch",
+   "name": "Sugar / Rustic / Carving (nhám, khắc)",
+   "desc": "Hạt nhám hoặc vân khắc nổi, bám chân tốt, có chiều sâu khi chạm.",
+   "value": "Ngoài trời, hồ bơi, cầu thang, sân vườn."
+  },
+  {
+   "group": "Chống trơn",
+   "name": "",
+   "desc": "Đo theo tiêu chuẩn DIN 51130: nghiêng dần tấm gạch đến khi người đi giày bắt đầu trượt. Góc càng lớn, cấp R càng cao, càng bám chân.",
+   "value": "Cấp | Góc trượt | Đề xuất không gian ứng dụng"
+  },
+  {
+   "group": "Chống trơn",
+   "name": "R9",
+   "desc": "Góc trượt 6–10°. Ma sát cơ bản.",
+   "value": "Phòng khách, phòng ngủ, khu khô."
+  },
+  {
+   "group": "Chống trơn",
+   "name": "R10",
+   "desc": "Góc trượt 10–19°.",
+   "value": "Bếp, phòng tắm gia đình, hành lang."
+  },
+  {
+   "group": "Chống trơn",
+   "name": "R11",
+   "desc": "Góc trượt 19–27°.",
+   "value": "Ban công, sân, lối đi ngoài trời, khu ướt."
+  },
+  {
+   "group": "Chống trơn",
+   "name": "R12",
+   "desc": "Góc trượt 27–35°.",
+   "value": "Bếp công nghiệp, đường dốc, ga ra."
+  },
+  {
+   "group": "Chống trơn",
+   "name": "R13",
+   "desc": "Góc trượt trên 35°.",
+   "value": "Khu dầu mỡ, nhà xưởng chuyên dụng."
+  },
+  {
+   "group": "Chỉ số & tiêu chuẩn",
+   "name": "",
+   "desc": "Các chỉ số thường in trên thùng gạch và trong công bố của nhà sản xuất.",
+   "value": "Chỉ số | Ý nghĩa | Mức nên chọn"
+  },
+  {
+   "group": "Chỉ số & tiêu chuẩn",
+   "name": "Độ hút nước (E)",
+   "desc": "Tỷ lệ nước viên gạch hút vào. Càng thấp càng đặc chắc, ít thấm ố, chịu thời tiết tốt.",
+   "value": "BIa ≤ 0,5% · BIb 0,5–3% · BIIa 3–6% · BIIb 6–10% · BIII > 10%."
+  },
+  {
+   "group": "Chỉ số & tiêu chuẩn",
+   "name": "Kháng mài mòn (PEI)",
+   "desc": "Độ bền của lớp men trước ma sát, từ cấp I đến V.",
+   "value": "I–II: tường, phòng ngủ · III: toàn bộ nhà ở · IV–V: thương mại, đông người."
+  },
+  {
+   "group": "Chỉ số & tiêu chuẩn",
+   "name": "Độ cứng Mohs",
+   "desc": "Khả năng chống trầy theo thang 1–10.",
+   "value": "Gạch lát sàn nên từ 5 trở lên. Porcelain thường đạt 6–7."
+  },
+  {
+   "group": "Chỉ số & tiêu chuẩn",
+   "name": "Độ bền uốn",
+   "desc": "Khả năng chịu tải trọng mà không nứt gãy.",
+   "value": "Porcelain nhóm BIa ≥ 35 N/mm² (ISO 10545-4)."
+  },
+  {
+   "group": "Chỉ số & tiêu chuẩn",
+   "name": "Kháng hoá chất, vết bẩn",
+   "desc": "Chịu chất tẩy rửa, axit nhẹ và chống bám bẩn.",
+   "value": "Cấp GA / ULA là tốt nhất · chống bẩn cấp 5 (ISO 10545-13, -14)."
+  },
+  {
+   "group": "Chỉ số & tiêu chuẩn",
+   "name": "Biến thiên màu (V1–V4)",
+   "desc": "Mức khác nhau về màu, vân giữa các viên cùng mẫu.",
+   "value": "V1 đồng đều · V2 nhẹ · V3 vừa · V4 ngẫu nhiên như đá thật."
+  },
+  {
+   "group": "Chỉ số & tiêu chuẩn",
+   "name": "Mài cạnh (Rectified)",
+   "desc": "Cạnh mài vuông, kích thước chính xác, cho phép ron nhỏ 1,5–2 mm.",
+   "value": "Tiêu chuẩn chung: TCVN 7745:2007 · ISO 13006 · EN 14411."
+  },
+  {
+   "group": "Lưu ý khi mua & thi công",
+   "name": "",
+   "desc": "Vài điều nhỏ giúp công trình đẹp như mong muốn.",
+   "value": ""
+  },
+  {
+   "group": "Lưu ý khi mua & thi công",
+   "name": "Mua dư 5–10%",
+   "desc": "Bù hao hụt khi cắt ghép, và để dành vài viên thay thế về sau.",
+   "value": ""
+  },
+  {
+   "group": "Lưu ý khi mua & thi công",
+   "name": "Cùng lô, cùng tone",
+   "desc": "Kiểm tra số lô, ký hiệu tone và size trên thùng trước khi thi công.",
+   "value": ""
+  },
+  {
+   "group": "Lưu ý khi mua & thi công",
+   "name": "Dùng keo dán gạch",
+   "desc": "Gạch từ 60×60 cm nên dán bằng keo, trải kín lưng viên để tránh bộp.",
+   "value": ""
+  },
+  {
+   "group": "Lưu ý khi mua & thi công",
+   "name": "Chừa ron và khe giãn nở",
+   "desc": "Ron 1,5–3 mm trong nhà, rộng hơn ở ngoài trời; chừa khe ở mép tường.",
+   "value": ""
+  }
+ ]
+}

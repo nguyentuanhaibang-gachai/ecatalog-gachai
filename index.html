@@ -1,0 +1,349 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Gach.AI · E-Catalog 2027</title>
+<meta name="google-site-verification" content="IIykL03-uknRLntx2gz3Jg7TGSwC6zNZLaJp7SkL9vg" />
+<link rel="canonical" href="https://ecataloggachai.netlify.app/">
+<meta name="claude:search" content="E-catalog gạch ốp lát 2027 của Gach.AI, trình bày như một cuốn catalog tạp chí: bìa, mục lục, câu chuyện thương hiệu, 10 bộ sưu tập kèm câu chuyện và 100 mẫu nổi bật, trang kỹ thuật về xương gạch, bề mặt, chống trơn, tiêu chuẩn, và trang thông tin công ty. Có nút tải hoặc xuất PDF. Còn gọi là catalogue gạch, bảng tra mã gạch.">
+<meta name="description" content="E-Catalog 2027 của Gach.AI: các mẫu gạch ốp lát nổi bật trong 10 bộ sưu tập, kèm hình ảnh và thông số từng mã. Chọn đúng gạch, đẹp trọn ngôi nhà.">
+<meta name="theme-color" content="#141414">
+<meta property="og:title" content="Gach.AI · E-Catalog 2027">
+<meta property="og:description" content="Các mẫu gạch ốp lát nổi bật trong 10 bộ sưu tập.">
+<link rel="icon" href="assets/logo-black.png">
+<link rel="preload" href="assets/fonts/bevietnampro-300-normal-vietnamese.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts.css">
+<link rel="stylesheet" href="assets/style.css">
+<!-- Google Analytics (không chạy khi xem thử trên máy hoặc khi xuất PDF) -->
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){ dataLayer.push(arguments); }
+  if (!/^(localhost|127\.0\.0\.1|)$/.test(location.hostname) && !/[?&]print\b/.test(location.search)) {
+    gtag('js', new Date());
+    gtag('config', 'G-M1N9LCD1HK');
+    var gaScript = document.createElement('script');
+    gaScript.async = true;
+    gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=G-M1N9LCD1HK';
+    document.head.appendChild(gaScript);
+  }
+</script>
+<script>
+  /* Cấu hình: dán link Web App của Apps Script vào API_URL để web tự lấy dữ liệu từ Google Sheet.
+     Để trống thì web dùng file data.json đi kèm.
+     PDF_URL: file PDF dựng sẵn để khách tải (để trống thì nút chỉ có "Xuất PDF từ trang này"). */
+  window.GACH_CONFIG = {
+    API_URL: "https://script.google.com/macros/s/AKfycbwwFt4PZDfBzHea9BMglHme4grW1-Mh5I0fqnDHaAl2uhlcMOTatLJ355DLmhl4KJ9GFg/exec",
+    PDF_URL: "Gach.AI-E-Catalog-2027.pdf"
+  };
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Bỏ qua tới nội dung</a>
+
+<header class="topbar" id="topbar">
+  <a class="logo" href="#top" aria-label="Gach.AI">
+    <img class="logo-w" src="assets/logo-white.png" alt="gach.ai" width="640" height="236">
+    <img class="logo-b" src="assets/logo-black.png" alt="" width="640" height="236">
+  </a>
+  <span class="topbar-label" data-t="top_label">E-Catalog 2027</span>
+  <div class="topbar-actions">
+    <button class="icon-btn" id="openSearch" aria-label="Tìm mã gạch">
+      <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+    </button>
+    <button class="icon-btn fav-btn" id="openFav" aria-label="Danh sách đã chọn">
+      <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>
+      <span class="badge" id="favCount" hidden>0</span>
+    </button>
+    <button class="btn btn-line-w btn-sm" id="openPdf" aria-haspopup="dialog">
+      <svg viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg><span data-t="pdf_button">Tải PDF</span>
+    </button>
+  </div>
+</header>
+
+<!-- Thanh chương bên phải kiểu catalog in -->
+<nav class="rail" id="rail" aria-label="Các chương">
+  <a href="#muc-luc" data-ch="muc-luc"><span data-t="rail_1">Mục lục</span></a>
+  <a href="#cau-chuyen" data-ch="cau-chuyen"><span data-t="rail_2">Câu chuyện</span></a>
+  <a href="#bo-suu-tap" data-ch="bo-suu-tap"><span data-t="rail_3">Bộ sưu tập</span></a>
+  <a href="#ky-thuat" data-ch="ky-thuat"><span data-t="rail_4">Kỹ thuật</span></a>
+  <a href="#lien-he" data-ch="lien-he"><span data-t="rail_5">Liên hệ</span></a>
+</nav>
+
+<main id="main">
+  <!-- BÌA -->
+  <section class="cover pg" id="top">
+    <div class="cover-img" aria-hidden="true"><div class="cover-img-in" id="coverImg" data-px="0.18"></div></div>
+    <div class="cover-shade"></div>
+    <span class="cover-side" data-t="cover_side">E-Catalog · Phiên bản 2027</span>
+    <div class="cover-inner">
+      <div class="cover-main">
+        <p class="cover-kicker rv" style="--d:.2s"><i></i><span data-t="hero_eyebrow">Smart Tile Solutions</span></p>
+        <h1 class="cover-title">
+          <span class="ct-1 rv" style="--d:.45s" data-t="hero_title_1">Bộ sưu tập</span>
+          <em class="ct-2 rv" style="--d:.75s" data-t="hero_title_2">nổi bật</em>
+        </h1>
+        <p class="cover-slogan rv" style="--d:1.15s" data-t="hero_slogan">Chọn đúng gạch, đẹp trọn ngôi nhà.</p>
+      </div>
+      <b class="cover-year rv" style="--d:1s" data-t="hero_title_3">2027</b>
+      <div class="cover-foot rv" style="--d:1.45s">
+        <div class="cover-stats">
+          <div><b id="statCodes">100</b><span data-t="stat_1_label">mẫu tuyển chọn</span></div>
+          <div><b id="statCols">10</b><span data-t="stat_2_label">bộ sưu tập</span></div>
+          <div><b data-t="stat_3_value">3.000+</b><span data-t="stat_3_label">mẫu trong kho</span></div>
+        </div>
+        <a class="btn btn-light" href="#muc-luc"><span data-t="hero_button">Mở catalog</span>
+          <svg viewBox="0 0 24 24"><path d="M12 5v14M5 12l7 7 7-7"/></svg></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- MỤC LỤC -->
+  <section class="toc pg" id="muc-luc" data-chapter="muc-luc">
+    <div class="toc-panel">
+      <p class="eyebrow eyebrow-w" data-t="index_eyebrow">E-Catalog 2027</p>
+      <h2 class="toc-title" data-t="index_title">Mục lục</h2>
+      <ol class="toc-list" id="tocList">
+        <li><a href="#cau-chuyen"><span>01</span><b data-t="ch1_title">Câu chuyện Gach.AI</b></a></li>
+        <li><a href="#bo-suu-tap"><span>02</span><b data-t="ch2_title">{so_bst} bộ sưu tập · {so_ma} mẫu</b></a><ol class="toc-sub" id="tocSub"></ol></li>
+        <li><a href="#ky-thuat"><span>03</span><b data-t="ch3_title">Kỹ thuật &amp; tiêu chuẩn</b></a></li>
+        <li><a href="#lien-he"><span>04</span><b data-t="ch4_title">Thông tin &amp; liên hệ</b></a></li>
+      </ol>
+      <p class="toc-note" data-t="index_sub">Chạm vào một bộ sưu tập để xem câu chuyện và các mẫu nổi bật. Bấm vào từng mẫu để xem ảnh lớn, thông số và nhận mẫu thử.</p>
+    </div>
+    <div class="toc-grid" id="indexGrid"></div>
+  </section>
+
+  <!-- CHƯƠNG 1: CÂU CHUYỆN -->
+  <section class="chapter-open pg" id="cau-chuyen" data-chapter="cau-chuyen">
+    <div class="co-panel">
+      <span class="co-num reveal">01</span>
+      <div class="reveal" style="--d:.15s">
+        <p class="eyebrow" data-t="story_eyebrow">Câu chuyện Gach.AI</p>
+        <h2 class="co-title" data-t="story_title">Gach.AI ra đời để việc chọn gạch nhẹ nhàng hơn.</h2>
+      </div>
+      <p class="co-lead reveal" style="--d:.3s" data-t="story_lead">Viên gạch sẽ ở cùng ngôi nhà vài chục năm. Vậy mà hành trình chọn gạch thường mệt hơn ta nghĩ, và một lựa chọn vội có thể khiến ta tiếc rất lâu.</p>
+    </div>
+    <div class="co-img rv-wipe"><div class="co-img-in" id="storyImg" data-px="0.1"></div></div>
+  </section>
+
+  <section class="story pg" data-chapter="cau-chuyen">
+    <div class="wrap">
+      <div class="story-head reveal">
+        <p class="eyebrow" data-t="pain_eyebrow">Nỗi lo quen thuộc</p>
+        <h2 class="h-xl" data-t="pain_title">Chọn gạch chưa bao giờ dễ.</h2>
+      </div>
+      <div class="pains">
+        <div class="pain reveal"><span>01</span><h3 data-t="pain1_title">Hoa mắt</h3><p data-t="pain1_text">Hàng nghìn mẫu, mỗi cửa hàng một kiểu. Xem mãi vẫn chưa chắc mẫu nào hợp với ngôi nhà mình.</p></div>
+        <div class="pain reveal"><span>02</span><h3 data-t="pain2_title">Mỏi chân</h3><p data-t="pain2_text">Chạy khắp các đại lý, ôm mẫu về so dưới ánh đèn nhà, rồi lại quay đi đổi.</p></div>
+        <div class="pain reveal"><span>03</span><h3 data-t="pain3_title">Đau ví</h3><p data-t="pain3_text">Mỗi nơi một giá, phát sinh khi mua thiếu, mua dư hay mua sai loại.</p></div>
+        <div class="pain reveal"><span>04</span><h3 data-t="pain4_title">Tiếc nuối</h3><p data-t="pain4_text">Lát xong mới thấy màu không như tưởng tượng. Nhưng gạch thì không thể gỡ ra làm lại.</p></div>
+      </div>
+
+      <div class="quote reveal">
+        <p data-t="story_quote">“Gach.AI giúp bạn chọn gạch đẹp, bền và vừa ngân sách, mà không phải chạy khắp nơi.”</p>
+      </div>
+
+      <div class="steps-wrap">
+        <div class="story-head reveal">
+          <p class="eyebrow" data-t="steps_eyebrow">Cách Gach.AI làm</p>
+          <h2 class="h-xl" data-t="steps_title">Ba bước, một lựa chọn đúng.</h2>
+        </div>
+        <div class="steps">
+          <div class="step reveal"><b>1</b><h3 data-t="step1_title">Kể nhu cầu</h3><p data-t="step1_text">Gửi bản vẽ, ảnh công trình hoặc chỉ một câu mô tả. Chuyên viên lọc từ hơn 3.000 mẫu xuống vài lựa chọn đáng cân nhắc.</p></div>
+          <div class="step reveal"><b>2</b><h3 data-t="step2_title">Chạm mẫu thật</h3><p data-t="step2_text">Mẫu sample gửi tận nơi, miễn phí. Đặt dưới ánh sáng thật của ngôi nhà, so màu với nội thất, trả lại trong 7 ngày.</p></div>
+          <div class="step reveal"><b>3</b><h3 data-t="step3_title">Nhận hàng tận nơi</h3><p data-t="step3_text">Giá niêm yết công khai. Hàng có sẵn giao trong 2 ngày, miễn phí nội thành TP.HCM, bảo hành 3 năm.</p></div>
+        </div>
+      </div>
+
+      <div class="principles">
+        <div class="pr reveal"><h3 data-t="pr1_title">Nhanh</h3><p data-t="pr1_text">Tư vấn trong ngày, giao hàng trong 2 ngày.</p></div>
+        <div class="pr reveal"><h3 data-t="pr2_title">Đủ</h3><p data-t="pr2_text">Đủ mẫu để chọn, đủ thông tin để quyết, đủ số lượng để thi công.</p></div>
+        <div class="pr reveal"><h3 data-t="pr3_title">Tận tâm</h3><p data-t="pr3_text">Không cố bán gạch rẻ nếu điều đó khiến bạn tốn tiền sửa chữa về sau.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CHƯƠNG 2: BỘ SƯU TẬP -->
+  <div class="chap-cols" id="bo-suu-tap" data-chapter="bo-suu-tap">
+    <section class="chapter-open chapter-open-dark pg">
+      <div class="co-panel">
+        <span class="co-num reveal">02</span>
+        <div class="reveal" style="--d:.15s">
+          <p class="eyebrow eyebrow-w" data-t="cols_eyebrow">Bộ sưu tập</p>
+          <h2 class="co-title" data-t="cols_title">{so_bst} bộ sưu tập, {so_ma} mẫu được chọn kỹ.</h2>
+        </div>
+        <p class="co-lead reveal" style="--d:.3s" data-t="cols_lead">Mỗi bộ sưu tập là một chất liệu, một cảm xúc. Đọc câu chuyện để hiểu tinh thần của nó, rồi chọn mẫu hợp với không gian của bạn.</p>
+      </div>
+      <div class="co-img rv-wipe"><div class="co-img-in" id="colsImg" data-px="0.1"></div></div>
+    </section>
+
+    <nav class="colnav" id="colnav" aria-label="Bộ sưu tập">
+      <div class="colnav-track" id="colnavTrack"></div>
+      <button class="filter-toggle" id="filterToggle" aria-expanded="false">
+        <svg viewBox="0 0 24 24"><path d="M4 6h16M7 12h10M10 18h4"/></svg><span>Lọc</span>
+      </button>
+    </nav>
+
+    <div class="filters" id="filters" hidden>
+      <div class="wrap filters-inner">
+        <label class="search-field">
+          <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+          <input id="q" type="search" placeholder="Nhập mã gạch, ví dụ 612DI41M" data-tp="search_placeholder" autocomplete="off" enterkeyhint="search">
+        </label>
+        <div class="chip-group"><span class="chip-label">Kích thước</span><div class="chips" id="fSize"></div></div>
+        <div class="chip-group"><span class="chip-label">Bề mặt</span><div class="chips" id="fSurface"></div></div>
+        <div class="chip-group"><span class="chip-label">Xuất xứ</span><div class="chips" id="fOrigin"></div></div>
+        <button class="link-btn" id="clearFilters">Xoá bộ lọc</button>
+      </div>
+    </div>
+
+    <section class="results wrap" id="results" hidden>
+      <div class="results-head"><h2 id="resultsTitle">Kết quả</h2><button class="link-btn" id="clearFilters2">Xoá bộ lọc</button></div>
+      <div class="grid" id="resultsGrid"></div>
+    </section>
+
+    <div id="collections"></div>
+  </div>
+
+  <!-- CHƯƠNG 3: KỸ THUẬT -->
+  <section class="chapter-open pg" id="ky-thuat" data-chapter="ky-thuat">
+    <div class="co-panel co-panel-stone">
+      <span class="co-num reveal">03</span>
+      <div class="reveal" style="--d:.15s">
+        <p class="eyebrow" data-t="tech_eyebrow">Kỹ thuật &amp; tiêu chuẩn</p>
+        <h2 class="co-title" data-t="tech_title">Hiểu viên gạch trước khi chọn.</h2>
+      </div>
+      <p class="co-lead reveal" style="--d:.3s" data-t="tech_lead">Xương gạch, bề mặt, độ chống trơn và các chỉ số kỹ thuật quyết định viên gạch bền đẹp ở đâu. Đây là những điều nên biết trước khi đặt hàng.</p>
+    </div>
+    <div class="co-img rv-wipe"><div class="co-img-in" id="techImg" data-px="0.1"></div></div>
+  </section>
+  <section class="tech pg" data-chapter="ky-thuat">
+    <div class="wrap" id="techBody"></div>
+  </section>
+
+  <!-- CHƯƠNG 4: THÔNG TIN & LIÊN HỆ -->
+  <section class="about pg" id="lien-he" data-chapter="lien-he">
+    <div class="about-panel">
+      <img class="about-logo" src="assets/logo-white.png" alt="gach.ai" width="640" height="236">
+      <p class="about-co" data-t="company_name">Công ty Cổ phần Giải pháp Gạch Thông minh</p>
+      <p class="about-en" data-t="company_en">Smart Tile Solutions · MST 0319258557</p>
+      <dl class="about-contact">
+        <div><dt data-t="label_hotline">Hotline / Zalo</dt><dd><a id="fPhone" href="#"></a></dd></div>
+        <div><dt data-t="label_email">Email</dt><dd><a id="fMail" href="#"></a></dd></div>
+        <div><dt data-t="label_web">Website</dt><dd><a href="https://gach.ai" target="_blank" rel="noopener" data-t="company_web">gach.ai</a></dd></div>
+        <div><dt data-t="label_showroom">Showroom</dt><dd id="fAddr"></dd></div>
+      </dl>
+      <div class="qrs">
+        <figure><img src="assets/qr-zalo.svg" alt="Mã QR Zalo Gach.AI" width="270" height="270"><figcaption data-t="qr_zalo">Quét để nhắn Zalo</figcaption></figure>
+        <figure><img src="assets/qr-web.svg" alt="Mã QR website gach.ai" width="270" height="270"><figcaption data-t="qr_web">Xem 3.000+ mẫu trên gach.ai</figcaption></figure>
+      </div>
+    </div>
+    <div class="about-main">
+      <p class="eyebrow" data-t="services_eyebrow">Chọn gạch cùng Gach.AI</p>
+      <h2 class="h-xl" data-t="services_title">Đúng mẫu. Đúng giá. Đúng cho ngôi nhà của bạn.</h2>
+      <div class="svc-grid">
+        <div class="svc reveal"><span class="svc-n">01</span><h3 data-t="svc1_title">Tư vấn 1–1</h3><p data-t="svc1_text">Chuyên viên lọc từ hơn 3.000 mẫu xuống vài lựa chọn hợp nhu cầu và ngân sách.</p></div>
+        <div class="svc reveal"><span class="svc-n">02</span><h3 data-t="svc2_title">Mẫu thật tận nhà</h3><p data-t="svc2_text">Gửi mẫu sample miễn phí, đổi trả trong 7 ngày để bạn chạm và so màu tại công trình.</p></div>
+        <div class="svc reveal"><span class="svc-n">03</span><h3 data-t="svc3_title">Giao nhanh 2 ngày</h3><p data-t="svc3_text">Hàng có sẵn giao trong 2 ngày, miễn phí nội thành TP.HCM.</p></div>
+        <div class="svc reveal"><span class="svc-n">04</span><h3 data-t="svc4_title">Bảo hành 3 năm</h3><p data-t="svc4_text">Giá niêm yết công khai, đồng hành tới khi ốp lát hoàn thiện.</p></div>
+      </div>
+      <div class="about-cta">
+        <p data-t="footer_cta_title">Cần mẫu thật để so màu?</p>
+        <a class="btn btn-dark" id="fSample" href="#" target="_blank" rel="noopener" data-t="footer_cta_button">Đặt mẫu miễn phí</a>
+      </div>
+      <p class="fine" data-t="disclaimer">Màu sắc trên màn hình và bản in có thể chênh lệch so với gạch thật do ánh sáng và thiết bị hiển thị. Thông số kỹ thuật theo công bố của nhà sản xuất. Giá niêm yết có thể thay đổi, vui lòng liên hệ để có báo giá mới nhất.</p>
+    </div>
+  </section>
+
+  <!-- BÌA SAU -->
+  <section class="back pg">
+    <img class="reveal" src="assets/logo-white.png" alt="gach.ai" width="640" height="236">
+    <p class="back-slogan reveal" data-t="back_slogan">Smart Tile Solutions</p>
+    <span class="back-foot"><span data-t="back_copy">© 2027 Gach.AI · E-Catalog 2027</span> <span id="fUpdated"></span></span>
+  </section>
+</main>
+
+<!-- Chi tiết sản phẩm -->
+<div class="detail" id="detail" role="dialog" aria-modal="true" aria-labelledby="dCode" hidden>
+  <div class="detail-backdrop" data-close></div>
+  <article class="detail-panel" id="detailPanel">
+    <button class="icon-btn detail-close" data-close aria-label="Đóng">
+      <svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg>
+    </button>
+    <div class="gallery">
+      <div class="gallery-track" id="gTrack"></div>
+      <div class="gallery-dots" id="gDots"></div>
+      <button class="g-nav g-prev" id="gPrev" aria-label="Ảnh trước"><svg viewBox="0 0 24 24"><path d="m15 6-6 6 6 6"/></svg></button>
+      <button class="g-nav g-next" id="gNext" aria-label="Ảnh sau"><svg viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></svg></button>
+      <div class="gallery-thumbs" id="gThumbs"></div>
+    </div>
+    <div class="info" id="info">
+      <p class="eyebrow" id="dCol"></p>
+      <h2 class="d-code" id="dCode"></h2>
+      <p class="d-sub" id="dSub"></p>
+      <p class="d-price" id="dPrice"></p>
+      <dl class="specs" id="dSpecs"></dl>
+      <div class="feats" id="dFeats"></div>
+      <p class="d-desc" id="dDesc"></p>
+      <div class="d-actions">
+        <a class="btn btn-dark" id="dSample" href="#" target="_blank" rel="noopener" data-t="detail_sample_button">Nhận mẫu thử miễn phí</a>
+        <button class="btn btn-line" id="dFav"><svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg><span>Thêm vào danh sách</span></button>
+        <button class="btn btn-line" id="dCopy">Sao chép mã</button>
+        <button class="btn btn-line" id="dShare">Chia sẻ</button>
+      </div>
+      <div class="d-pager">
+        <button class="link-btn" id="dPrevP">← Mẫu trước</button>
+        <span id="dPos"></span>
+        <button class="link-btn" id="dNextP">Mẫu sau →</button>
+      </div>
+    </div>
+  </article>
+</div>
+
+<!-- Danh sách đã chọn -->
+<aside class="drawer" id="favDrawer" hidden>
+  <div class="detail-backdrop" data-close-fav></div>
+  <div class="drawer-panel">
+    <div class="drawer-head">
+      <h3 data-t="fav_title">Danh sách đã chọn</h3>
+      <button class="icon-btn" data-close-fav aria-label="Đóng"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    </div>
+    <p class="muted small" data-t="fav_note">Chọn mẫu bạn thích rồi gửi danh sách cho Gach.AI để được báo giá và gửi mẫu.</p>
+    <ul class="fav-list" id="favList"></ul>
+    <div class="drawer-foot">
+      <button class="btn btn-dark" id="favSend" data-t="fav_send">Sao chép và gửi qua Zalo</button>
+      <button class="link-btn" id="favClear">Xoá danh sách</button>
+    </div>
+  </div>
+</aside>
+
+<!-- Tải PDF -->
+<div class="pdfbox" id="pdfBox" role="dialog" aria-modal="true" aria-labelledby="pdfTitle" hidden>
+  <div class="detail-backdrop" data-close-pdf></div>
+  <div class="pdfbox-panel">
+    <button class="icon-btn pdfbox-close" data-close-pdf aria-label="Đóng"><svg viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+    <p class="eyebrow" data-t="pdf_eyebrow">Lưu catalog</p>
+    <h3 id="pdfTitle" data-t="pdf_title">Tải E-Catalog 2027 bản PDF</h3>
+    <p class="muted small" data-t="pdf_note">Bản PDF khổ A4 ngang, xem tốt trên máy tính, điện thoại và in được.</p>
+    <a class="pdf-opt" id="pdfDownload" href="#" download>
+      <svg viewBox="0 0 24 24"><path d="M12 4v11m0 0-4.5-4.5M12 15l4.5-4.5M5 19h14"/></svg>
+      <span><b data-t="pdf_opt1_title">Tải bản PDF đầy đủ</b><small data-t="pdf_opt1_text">Bản dựng sẵn, tải về ngay</small></span>
+    </a>
+    <button class="pdf-opt" id="pdfPrint">
+      <svg viewBox="0 0 24 24"><path d="M7 9V4h10v5M7 17H5a1 1 0 0 1-1-1v-6a1 1 0 0 1 1-1h14a1 1 0 0 1 1 1v6a1 1 0 0 1-1 1h-2M7 14h10v6H7z"/></svg>
+      <span><b data-t="pdf_opt2_title">Xuất PDF từ trang này</b><small data-t="pdf_opt2_text">Dữ liệu mới nhất. Chọn “Lưu dưới dạng PDF” trong hộp in.</small></span>
+    </button>
+    <button class="pdf-opt" id="pdfFav">
+      <svg viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z"/></svg>
+      <span><b data-t="pdf_opt3_title">PDF các mẫu đã chọn</b><small data-t="pdf_opt3_text">Chỉ gồm những mẫu trong danh sách của bạn</small></span>
+    </button>
+  </div>
+</div>
+
+<div class="printing" id="printing" hidden><div><span class="spin"></span><p id="printingText">Đang chuẩn bị bản PDF…</p></div></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script src="assets/app.js" defer></script>
+</body>
+</html>
